@@ -32,7 +32,7 @@ faiss-cpu>=1.8.0,<1.9
 opencv-contrib-python-headless>=4.8.1.78,<5
 unstructured[all-docs]>=0.16.3,<0.17
 
-pytest==8.0.2
+pytest==9.0.3
 mypy==1.11.2
 types-PyYAML==6.0.12.20240917
 ruff==0.6.9
